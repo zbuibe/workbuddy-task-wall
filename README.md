@@ -6,6 +6,10 @@
 
 ![监控墙截图](docs/screenshot.png)
 
+多机整合 + Strata 监控完整视图：
+
+![多机监控墙全览](docs/wall-full.jpg)
+
 ## 特性
 
 - **只读安全**：纯读取 WorkBuddy 落盘文件，零修改、零侵入
